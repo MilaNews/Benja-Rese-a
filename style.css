@@ -1,0 +1,194 @@
+@font-face{
+	font-family:"Burbank Big Cd Bk";
+	src:url("fuente/fortnite.otf");
+}
+
+@font-face{
+	font-family:Xanmono;
+	src:url("fuente/Xanmono-Regular.ttf");
+}
+
+body{
+	margin:0;
+}
+
+header{
+	width:100%;
+	height:auto;
+	background-color:black;
+	display:flex;
+	justify-content:space-around;
+	align-items:center;
+}
+
+main{
+	width:100%;
+	height:auto;
+	background:#04102b;
+	display:flex;
+	align-items:center;
+	justify-content:space-around;
+}
+
+.texto{
+	width:60%;
+	height:auto;
+	background-color:#380463;
+	display:flex;
+	flex-direction:column;
+    align-items:center;
+	padding:2%;
+}	
+
+.foto{
+	width:30%;
+	height:auto;
+	display:flex;
+}
+
+footer{
+	width:100%;
+	height:auto;
+	background-color:black;
+	display:flex;
+	justify-content:space-around;
+	align-items:center;
+}
+
+.logo{
+	width:20%;
+	height:auto;
+}
+
+img{
+	width:100%;
+	height:auto;
+	border-radius:25px;
+}
+
+.logo2{
+	width:10%;
+	height:auto;
+}
+
+.social{
+	width:30%;
+	height:auto;
+	display:flex;
+	border-radius:25px;
+	justify-content: space-evenly;
+    align-items: center;
+}
+
+nav{
+	width:70%;
+	height:auto;
+	background-color:#4d00b2;
+	display:flex;
+	justify-content: space-evenly;
+    align-items:center;
+	border-radius:25px;
+}
+
+a:link, a:visited{
+	display:flex;
+	background-color:#d7793a;
+	width:15%;
+	height:80px;
+	justify-content: space-evenly;
+    align-items:center;
+	text-decoration:none;
+	font-weight:bold;/*negrita*/
+	color:#03e3fc;
+	border-radius:25px;
+	
+	transition:all 0.5s;/*cambia las propiedades a las de la hover*/
+}
+
+a:hover{
+	background-color:orange;
+	color:lightblue;
+	font-size:20px;
+	text-shadow:2px 4px 3px #4d00b2;
+}
+
+h1{
+	font-family:"Burbank Big Cd Bk";
+	font-weight:normal; /*quita la negrita del h1*/
+	text-align:center;
+	color:white;
+	font-size:50px;
+	margin-left:30px;
+	line-height:15px;
+}
+
+p{
+	color:#797b89;
+}
+
+.p{
+	color:black;
+
+
+	line-height:23px;
+	font-size:20px;
+}
+
+.nav{
+	font-family:Xanmono;
+	margin-left:30px;
+	line-height:23px;
+	font-size:20px;
+}
+
+/*mediaquieries*/
+
+@media screen and (max-width: 800px)
+
+{
+	main{
+		flex-direction:column;
+		align-items:center;
+	}
+	.texto
+	{
+		width:95%
+	}
+	.foto{
+		width:95%;
+		padding:2%;
+	}
+	header{
+		align-items:center;
+		flex-direction:column;
+		padding:2%;
+	}
+	.logo{
+		width:30%;
+	}
+	nav{
+		flex-direction:column;
+		align-items:center;
+		height:auto;
+	}
+	nav a:link{
+		width:80%;
+		height:auto;
+		padding:1%;
+	}
+	footer{
+		flex-direction:column;
+		align-items:center;
+	}
+	.logo2{
+		width:20%;
+		padding:4%;
+	}
+	.contacto{
+		width:35%;
+		font-size:20px;
+	}
+	.social{
+		width:70%;
+	}
+}
